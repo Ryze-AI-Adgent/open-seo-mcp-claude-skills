@@ -1,6 +1,6 @@
 {
   "name": "open-seo-mcp-skills",
-  "description": "Open-source SEO + GEO skills for Claude on the Ryze MCP \u2014 audits, keyword research, rank tracking, competitor gaps, backlinks, AI visibility. Real GSC/GA4/ads data plus built-in DataForSEO, no markup.",
+  "description": "SEO and GEO skills for Claude. Run audits, keyword research, rank tracking, competitor gaps, backlink reviews, and AI referral analysis with Ryze MCP.",
   "version": "0.2.0",
   "author": {
     "name": "Ryze AI",
@@ -13,7 +13,7 @@
     }
   },
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "repository": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills",
   "keywords": [
     "seo",
     "geo",

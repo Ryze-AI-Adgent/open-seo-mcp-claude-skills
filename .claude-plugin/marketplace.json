@@ -1,5 +1,5 @@
 {
-  "name": "ryze",
+  "name": "ryze-open-seo",
   "owner": {
     "name": "Ryze AI",
     "url": "https://get-ryze.ai"
@@ -8,7 +8,7 @@
     {
       "name": "open-seo-mcp-skills",
       "source": "./",
-      "description": "Open-source SEO + GEO skills for Claude on the Ryze MCP — audits, keyword research, rank tracking, competitor gaps, backlinks, AI visibility. Real GSC/GA4/ads data plus built-in DataForSEO, no markup."
+      "description": "SEO and GEO skills for Claude. Run audits, keyword research, rank tracking, competitor gaps, backlink reviews, and AI referral analysis with Ryze MCP."
     }
   ]
 }

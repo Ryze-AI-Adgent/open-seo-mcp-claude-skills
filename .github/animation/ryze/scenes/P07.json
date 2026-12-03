@@ -1,0 +1,52 @@
+{
+  "id": "P07",
+  "title": "Review a Search Console change",
+  "prompt": "Which page lost search clicks?",
+  "left_title": "Export Search Console data",
+  "right_title": "Claude skill + Ryze AI",
+  "left_steps": [
+    "Retrieve search-prior.csv",
+    "Retrieve search-current.csv",
+    "Retrieve page-indexing.csv"
+  ],
+  "right_steps": [
+    "Connect Search Console once",
+    "Ask Claude to run the SEO audit"
+  ],
+  "left_note": "Manual comparison of sample data.",
+  "right_note": "Documented connected path. Sample response.",
+  "right_kind": "documented",
+  "result_title": "Organic search · example result",
+  "rows": [
+    [
+      "Page",
+      "/pricing"
+    ],
+    [
+      "Prior → current",
+      "120 → 90"
+    ],
+    [
+      "Change",
+      "−25%"
+    ]
+  ],
+  "evidence": "README.md; skills/seo-audit/SKILL.md",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "search-prior.csv",
+    "search-current.csv",
+    "page-indexing.csv"
+  ],
+  "left_origin": "Search Console · export",
+  "left_target": "Spreadsheet",
+  "left_button": "Compare page clicks",
+  "right_actor": "Claude",
+  "right_state": "Search Console connected",
+  "right_button": "Run SEO audit",
+  "right_progress": "Comparing sample click data…",
+  "right_done": "Sample /pricing · −25%",
+  "right_platform": "Search Console",
+  "left_transfer_mode": "exports"
+}
