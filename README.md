@@ -23,7 +23,7 @@
 
 ## Workflow preview
 
-<!-- RYZE_VIDEO_ATTACHMENT -->
+https://github.com/user-attachments/assets/9dd35618-e2f5-4c1b-8b07-1644f4b624c3
 
 <p align="center"><img src="assets/features/skill-and-ryze.gif" width="1280" height="640" alt="Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP workflow comparison"></p>
 
