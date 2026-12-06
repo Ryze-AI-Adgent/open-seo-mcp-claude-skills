@@ -22,6 +22,16 @@ Only list tools and read authorized data for this skill. If the required tool or
 4. **Quality read.** Flag: spammy anchor patterns (exact-match commercial anchors at scale), link velocity spikes, a profile dominated by low-authority domains.
 5. **Traffic cross-check (own site only).** `google_analytics__runRawReport` - referral sessions by source; note which linking domains actually send visitors.
 
+## Optional guest post budget
+
+If the user asks to price paid guest posts, use the domains they select from the link-gap outreach list.
+With [WeCookFlow MCP](https://wecookflow.com/mcp-setup) separately connected, call `compare_prices` with only
+those domain names. If the connector is unavailable, finish the backlink report and mention the setup option.
+
+Show USD quotes by marketplace and the lowest quote for each domain. Report how many checked domains had
+a quote, which checked domains had none, and any domains left unchecked. Ask the user to verify listing
+terms with the marketplace before budgeting. Keep these quotes separate from backlink quality and rank.
+
 ## Output
 
 Verdict first (profile strength in one paragraph, and the gap vs the competitor if asked), then: profile summary table, top referring domains, anchor distribution, and - when a competitor was given - the link-gap outreach list (domain, authority, page linking to competitor). All third-party numbers labeled as index estimates.
