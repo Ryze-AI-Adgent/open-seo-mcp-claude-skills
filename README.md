@@ -51,7 +51,7 @@ The skills are MIT. Live tools require an active [Ryze](https://www.get-ryze.ai/
 
 ```
 claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
-claude plugin marketplace add Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills
+claude plugin marketplace add Ryze-AI-Adgent/open-seo-mcp-claude-skills
 claude plugin install open-seo-mcp-skills@ryze-open-seo
 ```
 
@@ -73,15 +73,15 @@ Sign in, pick your workspace, connect your Google Search Console / GA4 / ads acc
 **2. Install the skills** - run these Claude Code commands in your terminal:
 
 ```
-claude plugin marketplace add Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills
+claude plugin marketplace add Ryze-AI-Adgent/open-seo-mcp-claude-skills
 claude plugin install open-seo-mcp-skills@ryze-open-seo
 ```
 
 Or clone the repository and run the install script:
 
 ```bash
-git clone https://github.com/Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills
-bash ryze-open-seo-mcp-claude-skills/install.sh
+git clone https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
+bash open-seo-mcp-claude-skills/install.sh
 ```
 
 ## Why this exists
